@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Generator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Generator</h1>
+    <form action="/getweather" method="GET">
+      <button type="submit">To Check Whether It's Rainning</button>
+    </form>
+
+    <% if (weather) { %>
+      <div class="weather-box">
+        <p><%= weather %></p>
+      </div>
+    <% } %>
+  </div>
+</body>
+</html>
